@@ -58,7 +58,6 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
           name: 'TKO Motions Ltd',
           url: 'https://tkomotions.com/',
           email: 'temitopekehinde@tkomotions.com',
-          telephone: '+2347040739828',
           description: 'A Nigerian Business Innovation & Digital Solutions company building practical digital systems around real business problems.',
           address: { '@type': 'PostalAddress', addressCountry: 'NG' },
           identifier: { '@type': 'PropertyValue', propertyID: 'CAC RC', value: '8976551' },

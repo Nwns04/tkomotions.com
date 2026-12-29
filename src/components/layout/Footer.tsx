@@ -40,7 +40,6 @@ export function Footer() {
 
         <div className="flex flex-col gap-2 border-b border-white/25 py-4 text-xs sm:flex-row sm:flex-wrap sm:gap-x-6">
           <a href="mailto:temitopekehinde@tkomotions.com" className="break-all">temitopekehinde@tkomotions.com</a>
-          <a href="tel:+2347040739828">+234 704 073 9828</a>
         </div>
 
         <nav className="flex flex-wrap gap-x-6 gap-y-3 border-b border-white/25 py-4" aria-label="Footer primary navigation">

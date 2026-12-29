@@ -81,6 +81,48 @@ const featuredAiSolutions = [
   { title: 'AI BUSINESS OPERATIONS', price: '₦750K+ SETUP + ₦120K+ / MONTH', description: 'Automate how your business works.' },
 ];
 
+const aiVisuals = {
+  'AI CUSTOMER ASSISTANT': (
+    <svg viewBox="0 0 120 80" fill="none" className="h-full w-full">
+      <rect x="10" y="14" width="52" height="22" rx="6" stroke="currentColor" strokeWidth="1.2" />
+      <path d="M22 36v8l8-8" stroke="currentColor" strokeWidth="1.2" />
+      <rect x="58" y="40" width="52" height="22" rx="6" stroke="currentColor" strokeWidth="1.2" />
+      <path d="M98 62v8l-8-8" stroke="currentColor" strokeWidth="1.2" />
+      <circle cx="24" cy="25" r="2" fill="currentColor" />
+      <circle cx="34" cy="25" r="2" fill="currentColor" />
+      <circle cx="44" cy="25" r="2" fill="currentColor" />
+    </svg>
+  ),
+  'AI LEAD ASSISTANT': (
+    <svg viewBox="0 0 120 80" fill="none" className="h-full w-full">
+      <path d="M14 16h92l-32 30v18l-12 8V46L14 16z" stroke="currentColor" strokeWidth="1.2" />
+      <path d="M28 28h64" stroke="currentColor" strokeWidth="1.2" strokeDasharray="3 4" />
+      <path d="M42 40h36" stroke="currentColor" strokeWidth="1.2" strokeDasharray="3 4" />
+      <circle cx="96" cy="16" r="4" fill="currentColor" />
+    </svg>
+  ),
+  'AI SALES ENGINE': (
+    <svg viewBox="0 0 120 80" fill="none" className="h-full w-full">
+      <path d="M14 64L44 44l18 12 30-34" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M78 22h18v18" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round" />
+      <circle cx="14" cy="64" r="3" fill="currentColor" />
+      <circle cx="44" cy="44" r="3" fill="currentColor" />
+      <circle cx="62" cy="56" r="3" fill="currentColor" />
+    </svg>
+  ),
+  'AI BUSINESS OPERATIONS': (
+    <svg viewBox="0 0 120 80" fill="none" className="h-full w-full">
+      <rect x="14" y="14" width="24" height="18" rx="4" stroke="currentColor" strokeWidth="1.2" />
+      <rect x="82" y="14" width="24" height="18" rx="4" stroke="currentColor" strokeWidth="1.2" />
+      <rect x="48" y="48" width="24" height="18" rx="4" stroke="currentColor" strokeWidth="1.2" />
+      <path d="M38 23h44" stroke="currentColor" strokeWidth="1.2" />
+      <path d="M26 32v20h22" stroke="currentColor" strokeWidth="1.2" />
+      <path d="M94 32v20H72" stroke="currentColor" strokeWidth="1.2" />
+      <circle cx="60" cy="57" r="3" fill="currentColor" />
+    </svg>
+  ),
+};
+
 export default function HomePage() {
   const featuredNotes = posts
     .filter((post) => !post.draft)
@@ -165,25 +207,16 @@ export default function HomePage() {
                 <Reveal key={solution.title} delay={index * 0.05}>
                   <article className="border-t border-kh-rule py-5">
                     <span className="font-mono text-[9px] tracking-[0.055em] text-kh-muted">0{index + 1}</span>
+                    <div className="mt-3 flex h-20 items-center justify-center rounded-sm bg-kh-bg/50 text-kh-green">
+                      {aiVisuals[solution.title as keyof typeof aiVisuals] ?? null}
+                    </div>
                     <h3 className="mt-3 text-lg font-medium tracking-[-0.025em]">{solution.title}</h3>
                     <p className="mt-2 text-sm leading-relaxed text-kh-muted">{solution.description}</p>
-                    <p className="mt-4 font-mono text-[10px] tracking-[0.055em] text-kh-green">{solution.price}</p>
                   </article>
                 </Reveal>
               ))}
             </div>
           </div>
-          <Reveal>
-            <div className="mt-10 flex flex-wrap items-center justify-between gap-4 border-t border-kh-rule pt-5">
-              <div>
-                <h3 className="text-base font-medium">Need something more complex?</h3>
-                <p className="mt-1 text-sm text-kh-muted">Enterprise &amp; custom AI systems, from ₦1.5m.</p>
-              </div>
-              <Link href="/solutions/ai#custom-ai-systems" className="inline-flex items-center gap-2 border-b border-kh-green pb-1 font-mono text-[9px] tracking-[0.055em] text-kh-green">
-                EXPLORE CUSTOM SYSTEMS <span aria-hidden="true" className="text-base">→</span>
-              </Link>
-            </div>
-          </Reveal>
         </div>
       </section>
 

@@ -29,13 +29,13 @@ const clientSystems = [
 ];
 
 const tkoProducts = [
-  {
-    name: 'TAXBOT NAIJA',
-    description: 'A WhatsApp-first Nigerian tax assistant combining tax information, calculations and AI-assisted guidance.',
-    href: '/work/taxbot-naija',
-    liveUrl: 'https://taxbotnaija.com',
-    preview: '/images/hero/people-candidate.webp',
-  },
+  // {
+  //   name: 'TAXBOT NAIJA',
+  //   description: 'A WhatsApp-first Nigerian tax assistant combining tax information, calculations and AI-assisted guidance.',
+  //   href: '/work/taxbot-naija',
+  //   liveUrl: 'https://taxbotnaija.com',
+  //   preview: '/images/hero/people-candidate.webp',
+  // },
 ];
 
 export default function ProductsPage() {

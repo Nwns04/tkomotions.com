@@ -346,11 +346,11 @@ export default function KineticHome() {
           </article>
           <p className="kh-live-description">{activeBuild.description}</p>
         </section>
-
+{/* 
         <section className="kh-taxbot kh-section" id="product" aria-labelledby="kh-taxbot-title">
           <div className="kh-section-label"><span>PRODUCT / TAXBOT NAIJA</span><span>TKO PRODUCT DIRECTION</span></div>
           <div className="kh-taxbot-layout"><span className="kh-taxbot-index">TB<span>↗</span></span><div><p className="kh-overline">WHATSAPP-FIRST / NIGERIA</p><h2 id="kh-taxbot-title">TAXBOT<br /><em>NAIJA.</em></h2><p className="kh-taxbot-copy">A WhatsApp-first Nigerian tax assistant combining tax information, calculations and AI-assisted guidance.</p><a className="kh-text-link" href="https://taxbotnaija.com" target="_blank" rel="noreferrer">EXPLORE PRODUCT <Arrow diagonal /></a></div></div>
-        </section>
+        </section> */}
 
         <section className="kh-field kh-section" id="field-notes" aria-labelledby="kh-field-title">
           <div className="kh-section-label"><span>05 / FIELD NOTES</span><span>IDEAS IN THE WORKSHOP</span></div>
@@ -360,12 +360,12 @@ export default function KineticHome() {
 
         <section className="kh-about kh-section" id="about" aria-labelledby="kh-about-title">
           <div className="kh-section-label"><span>ABOUT / TKO MOTIONS LTD</span><span>RC 8976551</span></div>
-          <div className="kh-about-grid"><h2 id="kh-about-title">WE IDENTIFY.<br />WE INVESTIGATE.<br />WE DESIGN.<br /><em>WE BUILD.</em></h2><div><p className="kh-about-lead">TKO Motions is a Nigerian Business Innovation & Digital Solutions company working at the intersection of business, software, AI and innovation.</p><p>We look for the blockage. We explore the opportunity. Then we build the useful thing and move forward.</p><a href="#contact" className="kh-text-link">START A CONVERSATION <Arrow /></a></div></div>
+          <div className="kh-about-grid"><h2 id="kh-about-title">WE IDENTIFY.<br />WE INVESTIGATE.<br />WE DESIGN.<br /><em>WE BUILD.</em></h2><div><p className="kh-about-lead">TKO Motions is a Business Innovation & Digital Solutions company working at the intersection of business, software, AI and innovation.</p><p>We look for the blockage. We explore the opportunity. Then we build the useful thing and move forward.</p><a href="#contact" className="kh-text-link">START A CONVERSATION <Arrow /></a></div></div>
         </section>
 
         <section className="kh-contact kh-section" id="contact" aria-labelledby="kh-contact-title">
           <div className="kh-section-label"><span>06 / CONTACT</span><span>START WITH THE PROBLEM</span></div>
-          <div className="kh-contact-grid"><div><p className="kh-overline">PROJECT INTAKE / 001</p><h2 id="kh-contact-title">WHAT SHOULD<br /><em>MOVE?</em></h2><p className="kh-contact-copy">Tell us what isn’t working, what you’re trying to build, or what opportunity you’re exploring.</p><a className="kh-contact-email" href="mailto:temitopekehinde@tkomotions.com">temitopekehinde@tkomotions.com <Arrow diagonal /></a></div>
+          <div className="kh-contact-grid"><div><p className="kh-overline">PROJECT INTAKE / 001</p><h2 id="kh-contact-title">WHAT SHOULD<br /><em>MOVE?</em></h2><p className="kh-contact-copy">Tell us what isn’t working, what you’re trying to build, or what opportunity you’re exploring.</p><a className="kh-contact-email" href="mailto:hello@tkomotions.com">hello@tkomotions.com <Arrow diagonal /></a></div>
             <ProjectForm className="kh-project-form" />
           </div>
         </section>

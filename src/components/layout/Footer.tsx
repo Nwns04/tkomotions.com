@@ -39,7 +39,7 @@ export function Footer() {
         </div>
 
         <div className="flex flex-col gap-2 border-b border-white/25 py-4 text-xs sm:flex-row sm:flex-wrap sm:gap-x-6">
-          <a href="mailto:temitopekehinde@tkomotions.com" className="break-all">temitopekehinde@tkomotions.com</a>
+          <a href="mailto:hello@tkomotions.com" className="break-all">hello@tkomotions.com</a>
         </div>
 
         <nav className="flex flex-wrap gap-x-6 gap-y-3 border-b border-white/25 py-4" aria-label="Footer primary navigation">
@@ -60,7 +60,7 @@ export function Footer() {
 
         <div className="flex flex-col gap-2 pt-3 font-mono text-[7px] tracking-[0.03em] text-white/60 md:flex-row md:items-center md:justify-between">
           <span>© {year} TKO MOTIONS LTD · RC 8976551</span>
-          <span>NIGERIA</span>
+          {/* <span>NIGERIA</span> */}
           <Link href="/contact" className="text-kh-lime">START A PROJECT ↗</Link>
         </div>
       </div>

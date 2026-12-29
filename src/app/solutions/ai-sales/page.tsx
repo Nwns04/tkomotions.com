@@ -49,7 +49,7 @@ export default function AISalesPage() {
               <Link href="#demo" className="rounded-full bg-kh-green px-6 py-3 text-sm font-medium text-white transition-opacity hover:opacity-90">
                 Try the Demo
               </Link>
-              <Link href="/lead-dashboard" className="rounded-full border border-kh-rule bg-white px-6 py-3 text-sm font-medium text-kh-ink transition-colors hover:border-kh-green hover:text-kh-green">
+              <Link href="/lead-dashboard?demo=1" className="rounded-full border border-kh-rule bg-white px-6 py-3 text-sm font-medium text-kh-ink transition-colors hover:border-kh-green hover:text-kh-green">
                 View Lead Dashboard
               </Link>
               <Link href="/contact" className="rounded-full border border-kh-rule bg-white px-6 py-3 text-sm font-medium text-kh-ink transition-colors hover:border-kh-green hover:text-kh-green">

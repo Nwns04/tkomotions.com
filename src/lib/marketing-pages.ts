@@ -4,7 +4,7 @@ export const marketingPages: Record<string, MarketingPageData> = {
   about: {
     eyebrow: 'ABOUT / TKO MOTIONS LTD',
     title: 'We identify. We investigate. We design. We build.',
-    intro: 'TKO Motions is a Nigerian Business Innovation & Digital Solutions company working across business, software, AI and product development.',
+    intro: 'TKO Motions is a Business Innovation & Digital Solutions company working across business, software, AI and product development.',
     sections: [
       { index: '01', title: 'Start with the work', body: 'We look at how a business operates, where effort gets repeated, and what people need to move forward.' },
       { index: '02', title: 'Make the problem specific', body: 'We define the intended change before settling on a tool, platform or technical approach.' },
@@ -53,7 +53,7 @@ export const marketingPages: Record<string, MarketingPageData> = {
       { index: '02', title: 'Current openings', body: 'There are no public openings listed at this time. For a future opportunity, introduce yourself by email.' },
     ],
     cta: 'Introduce yourself',
-    ctaHref: 'mailto:temitopekehinde@tkomotions.com?subject=Career%20enquiry',
+    ctaHref: 'mailto:hello@tkomotions.com?subject=Career%20enquiry',
   },
   partners: {
     eyebrow: 'PARTNERS / BUILDING TOGETHER',
@@ -81,7 +81,7 @@ export const marketingPages: Record<string, MarketingPageData> = {
     intro: 'This page is a working draft and is not a substitute for a reviewed privacy notice.',
     sections: [
       { index: '01', title: 'Project enquiries', body: 'The project form collects the details you choose to provide so TKO Motions can respond to your enquiry.' },
-      { index: '02', title: 'Contact', body: 'For questions about information submitted through this website, email temitopekehinde@tkomotions.com.' },
+      { index: '02', title: 'Contact', body: 'For questions about information submitted through this website, email hello@tkomotions.com.' },
     ],
     notice: 'Draft for review: retention periods, processors, cookie use, data-subject rights and a formal privacy contact must be confirmed before publication as a legal notice.',
   },

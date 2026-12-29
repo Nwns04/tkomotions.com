@@ -6,7 +6,7 @@ import { FieldNotesList } from '@/components/field-notes/FieldNotesList';
 
 export const metadata: Metadata = {
   title: 'Field Notes',
-  description: 'Practical thinking on AI, software, business systems, Nigerian technology, and building products.',
+  description: 'Practical thinking on AI, software, business systems, technology, and building products.',
   alternates: { canonical: '/field-notes' },
 };
 
@@ -33,7 +33,7 @@ export default function FieldNotesPage() {
         </Reveal>
         <Reveal delay={0.1}>
           <p className="mt-8 max-w-2xl text-lg leading-relaxed text-kh-muted">
-            A place for practical thinking on AI, software, business systems, Nigerian technology, and building products.
+            A place for practical thinking on AI, software, business systems, technology, and building products.
           </p>
         </Reveal>
       </section>

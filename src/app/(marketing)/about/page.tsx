@@ -56,7 +56,7 @@ export default function AboutPage() {
 
         <Reveal delay={0.08}>
           <p className="mt-8 max-w-2xl text-lg leading-relaxed text-kh-muted md:text-xl">
-            TKO Motions is a Nigerian business innovation and digital solutions company working across software,
+            TKO Motions is a business innovation and digital solutions company working across software,
             AI, automation, and digital product thinking.
           </p>
         </Reveal>

@@ -41,7 +41,7 @@ export function ProjectForm({ className = '' }: { className?: string }) {
     setStatus('');
     try {
       const response = await fetch('/api/contact', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(values) });
-      if (!response.ok) throw new Error('The message could not be sent. Please email temitopekehinde@tkomotions.com.');
+      if (!response.ok) throw new Error('The message could not be sent. Please email hello@tkomotions.com.');
       setStatus('Thanks. Your project enquiry has been sent.');
     } catch (error) {
       setStatus(error instanceof Error ? error.message : 'Something went wrong. Please try again.');

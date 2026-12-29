@@ -39,10 +39,10 @@ const faqs = [
     q: 'Do you build AI products?',
     a: 'Yes. AI can be incorporated into products and business workflows where it provides a practical advantage.',
   },
-  {
-    q: 'Do you work with businesses outside Nigeria?',
-    a: 'Where appropriate, TKO can work with organizations outside Nigeria.',
-  },
+  // {
+  //   q: 'Do you work with businesses outside Nigeria?',
+  //   a: 'Where appropriate, TKO can work with organizations outside Nigeria.',
+  // },
   {
     q: 'How much does a project cost?',
     a: 'There is no single fixed price. Cost depends on scope, complexity, integrations, timeline and ongoing requirements.',

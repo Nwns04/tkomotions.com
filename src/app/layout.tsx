@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import Script from 'next/script';
 import { Footer } from '@/components/layout/Footer';
 import { Header } from '@/components/layout/Header';
 import { SmoothScroll } from '@/components/layout/SmoothScroll';
@@ -47,6 +48,12 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" />
       </head>
       <body className="flex min-h-screen flex-col">
+        <Script
+          type="module"
+          src="https://static.cloudflareinsights.com/beacon.min.js"
+          data-cf-beacon={JSON.stringify({ token: 'd12dff9f22e54b1792b6e7dce1fb3034' })}
+          strategy="afterInteractive"
+        />
         <SmoothScroll>
           <Header />
           <main className="flex-1">{children}</main>
@@ -58,7 +65,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
           name: 'TKO Motions Ltd',
           url: 'https://tkomotions.com/',
           email: 'temitopekehinde@tkomotions.com',
-          description: 'A Nigerian Business Innovation & Digital Solutions company building practical digital systems around real business problems.',
+          description: 'A Business Innovation & Digital Solutions company building practical digital systems around real business problems.',
           address: { '@type': 'PostalAddress', addressCountry: 'NG' },
           identifier: { '@type': 'PropertyValue', propertyID: 'CAC RC', value: '8976551' },
         }) }} />

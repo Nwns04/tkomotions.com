@@ -35,13 +35,13 @@ const sections = [
     title: 'LIABILITY',
     body: 'To the extent permitted by law, TKO Motions is not liable for indirect, incidental, or consequential damages arising from use of this website.',
   },
-  {
-    title: 'GOVERNING LAW',
-    body: 'These terms are governed by the laws of the Federal Republic of Nigeria.',
-  },
+  // {
+  //   title: 'GOVERNING LAW',
+  //   body: 'These terms are governed by the laws of the Federal Republic of Nigeria.',
+  // },
   {
     title: 'CONTACT',
-    body: 'For questions about these terms, contact temitopekehinde@tkomotions.com.',
+    body: 'For questions about these terms, contact hello@tkomotions.com.',
   },
 ];
 

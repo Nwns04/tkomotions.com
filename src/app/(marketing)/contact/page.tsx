@@ -46,8 +46,8 @@ export default function ContactPage() {
               </p>
 
               <div className="mt-8 flex flex-col items-start gap-4">
-                <Link href="mailto:temitopekehinde@tkomotions.com" className="inline-flex items-center gap-2 font-mono text-[9px] tracking-[0.055em] text-kh-green">
-                  temitopekehinde@tkomotions.com <span aria-hidden="true">↗</span>
+                <Link href="mailto:hello@tkomotions.com" className="inline-flex items-center gap-2 font-mono text-[9px] tracking-[0.055em] text-kh-green">
+                  hello@tkomotions.com <span aria-hidden="true">↗</span>
                 </Link>
               </div>
             </div>

@@ -49,7 +49,7 @@ const sections = [
   },
   {
     title: 'CONTACT',
-    body: 'For privacy questions, contact temitopekehinde@tkomotions.com.',
+    body: 'For privacy questions, contact hello@tkomotions.com.',
   },
   {
     title: 'POLICY UPDATES',
@@ -63,7 +63,7 @@ export default function PrivacyPage() {
       <section className="kh-container pt-20 pb-14">
         <p className="kh-label mb-12 flex justify-between border-b border-kh-rule pb-3">
           <span>LEGAL / PRIVACY</span>
-          <span className="text-right">LAST UPDATED: JANUARY 2026</span>
+          <span className="text-right">LAST UPDATED: 15 OCTOBER 2026</span>
         </p>
         <h1 className="max-w-4xl text-4xl font-medium leading-[0.98] tracking-[-0.06em] md:text-6xl">
           PRIVACY
@@ -77,6 +77,17 @@ export default function PrivacyPage() {
 
       <section className="kh-container pb-24">
         <div className="grid gap-12 md:gap-16">
+          <article id="assistant" className="scroll-mt-24 border-t border-kh-rule pt-6">
+            <h2 className="text-xl font-medium md:text-2xl">BUSINESS ASSISTANT AND DEMO</h2>
+            <div className="mt-3 max-w-2xl space-y-4 text-base leading-relaxed text-kh-muted">
+              <p>Notice version: 2026-10-15. The fictional property demo helps you explore sample homes and prepare an enquiry. Use sample details and avoid sensitive information, passwords and payment details. Chat text may be sent to configured AI providers to prepare a response; provider terms, processing locations and international transfer arrangements require review before launch.</p>
+              <p>Saving contact details requires a separate, unchecked permission choice. It allows the team to save and respond to that enquiry, including a requested appointment or follow-up. It does not provide marketing permission. You can continue chatting without submitting a contact form.</p>
+              <p>The default product retention period is 90 days since the most recent activity for conversations and linked enquiries, including lead contact details, message content, appointments and follow-ups. A business can choose a shorter period. This is our proposed product policy, not a statutory retention period. Legal holds can delay erasure. Financial and accounting records remain separate and require a reviewed retention schedule.</p>
+              <p>The demo uses an encrypted visitor cookie for up to seven days to associate your browser with its conversation. During a database outage it may also hold a small encrypted fictional chat context. Cookie classification, any additional consent requirements and the final retention policy remain subject to review before launch.</p>
+              <p>Use “Withdraw contact permission and request deletion” below the demo to close the current chat, withdraw enquiry permission and record a deletion request. Your browser copy is cleared when accepted. Erasure may wait for review, a legal hold or work already in flight. Emails already delivered, provider records and backups need separate review. A new chat starts a new visitor session.</p>
+              <p>Business owners can record visitor-data or account-deletion requests under Privacy and data in their workspace. Account closure requires review; submitting a request does not delete required financial records or confirm that the account has been closed. For access, corrections, objections, restriction, withdrawal or deletion assistance, contact <a href="mailto:hello@tkomotions.com" className="text-kh-green underline">hello@tkomotions.com</a></p>
+            </div>
+          </article>
           {sections.map((section, i) => (
             <article key={section.title} className="border-t border-kh-rule pt-6">
               <span className="font-mono text-[9px] tracking-[0.055em] text-kh-muted">{String(i + 1).padStart(2, '0')}</span>

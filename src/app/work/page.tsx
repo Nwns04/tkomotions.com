@@ -31,17 +31,17 @@ const projects = [
     href: '/work/tko-motions',
     status: 'LIVE',
   },
-  {
-    number: '003',
-    name: 'TAXBOT NAIJA',
-    category: 'TKO PRODUCT / WHATSAPP AI',
-    description:
-      'A WhatsApp-first Nigerian tax assistant combining tax information, calculations and AI-assisted guidance.',
-    preview: '/images/hero/compute-wide.webp',
-    liveUrl: 'https://taxbotnaija.com',
-    href: '/work/taxbot-naija',
-    status: 'LIVE',
-  },
+  // {
+  //   number: '003',
+  //   name: 'TAXBOT NAIJA',
+  //   category: 'TKO PRODUCT / WHATSAPP AI',
+  //   description:
+  //     'A WhatsApp-first Nigerian tax assistant combining tax information, calculations and AI-assisted guidance.',
+  //   preview: '/images/hero/compute-wide.webp',
+  //   liveUrl: 'https://taxbotnaija.com',
+  //   href: '/work/taxbot-naija',
+  //   status: 'LIVE',
+  // },
 ];
 
 export default function WorkPage() {
